@@ -1,0 +1,25 @@
+{
+  "name": "decentralized-storage-backend",
+  "version": "1.0.0",
+  "description": "Backend for decentralized cloud storage platform",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@helia/http": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-async-handler": "^1.2.0",
+    "firebase-admin": "^11.10.1",
+    "jsonwebtoken": "^9.0.2",
+    "kubo-rpc-client": "^5.2.0",
+    "multer": "^2.0.0-rc.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
